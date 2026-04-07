@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+*.local
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# NETRA-AI large files (skip for Docker)
+NETRA-AI/yolov8m-seg.pt
+NETRA-AI/weights/
+NETRA-AI/runs/
+NETRA-AI/datasets/
+NETRA-AI/output/
+
+# Uploaded media
+netra-api/uploads/*.mp4
+netra-api/uploads/*.jpg
+netra-api/uploads/*.png
+
+# Video folder
+video/

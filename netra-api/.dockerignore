@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log*
+.env
+.env.local
+.env.example
+.git
+.gitignore
+Dockerfile
+.dockerignore
+uploads/*.mp4
+uploads/*.jpg
+uploads/*.png
